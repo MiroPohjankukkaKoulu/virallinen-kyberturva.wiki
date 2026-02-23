@@ -1,10 +1,10 @@
 Asennetut ohjelmat ja niiden versiot.
 
 käyttöjärjestelmä Windows 10 Enterprise 64 bit, 22H2, US-English suomalaisin maa asetuksin.
-Hyper-V Aktivoitu käyttäjille.
-Visual Studio Code, versio: x64 1.109.5
-microsoft office 2019: en osannut asentaa sovelluksia microsoftin sivuilta tai lisenssin oikeudet eivät kata lokaaleja sovelluksia.
-word. versio: -
+. Hyper-V Aktivoitu käyttäjille.
+. Visual Studio Code, versio: x64 1.109.5
+. microsoft office 2019: en osannut asentaa sovelluksia microsoftin sivuilta tai lisenssin oikeudet eivät kata lokaaleja sovelluksia.
+. word. versio: -
 excel. versio: -
 powerpoint. versio: -
 ShareX, versio: 19.0.2
