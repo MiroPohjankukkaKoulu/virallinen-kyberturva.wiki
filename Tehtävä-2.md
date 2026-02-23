@@ -13,4 +13,10 @@ e) sha256 arvon voi tarkistaa certutil kommandilla, eli mene ensin cmd ja siirry
 3. tästä syntyy sotkuinen hash symbolijono.
 4. vertaa symbolijonoa tiedoston kehittäjän jakamaan symbolijonoon. jos ne täsmäävät 100% olette molemmat saaneet sha256 arvon samasta tiedostosta. (hyvä muistaa että tämä ei tee tiedostosta 100% turvallista)
 
-f)
+f) 1. tarkistaisin että reitti mitä pitkin netti tulee on kunnossa
+2. ruuvimeisseliä
+3. tässä tilanteessa koulun it vastuuhenkilölle olisi hyvä tehdä ilmoitus
+
+g) sovelluksessa ei ole edes turvapäivitysten ylläpitoa enää. muutamia haavoittuvuuksia mitkä voivat johtaa tietoturva riskeihin. suosittelisin käyttämään jotain muuta versiota sovelluksesta joka olisi turvallisempi ja saisi päivityksiä. mutta jos opettaja haluaa varmasti että se ladatan niin lataan sen silloin.
+
+h)
