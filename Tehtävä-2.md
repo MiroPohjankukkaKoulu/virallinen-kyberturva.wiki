@@ -14,9 +14,9 @@ e) sha256 arvon voi tarkistaa certutil kommandilla, eli mene ensin cmd ja siirry
 4. vertaa symbolijonoa tiedoston kehittäjän jakamaan symbolijonoon. jos ne täsmäävät 100% olette molemmat saaneet sha256 arvon samasta tiedostosta. (hyvä muistaa että tämä ei tee tiedostosta 100% turvallista)
 
 f) 1. tarkistaisin että reitti mitä pitkin netti tulee on kunnossa
-2. ruuvimeisseliä
+2. ruuvimeisseliä ja verkkoliikenteen haistelu työkaluja.
 3. tässä tilanteessa koulun it vastuuhenkilölle olisi hyvä tehdä ilmoitus
 
 g) sovelluksessa ei ole edes turvapäivitysten ylläpitoa enää. muutamia haavoittuvuuksia mitkä voivat johtaa tietoturva riskeihin. suosittelisin käyttämään jotain muuta versiota sovelluksesta joka olisi turvallisempi ja saisi päivityksiä. mutta jos opettaja haluaa varmasti että se ladatan niin lataan sen silloin.
 
-h)
+h) asiat jotka vaativat nimen omaisen suostumuksen ovat: uskonnollinen vakaumus, poliittiset mielipiteet, ammattiyhdistysliikkeen jäsenyys. perustiedot eivät vaadi nimenomaista suostumusta mutta vaativat käsittely perusteen. näitä tietoja ovat esim: nimitiedot, syntymävuosi ja ammatti. jos henkilö on kuollut tietosuojalaki ei päde. ja poikkeuksena kaikelle on että jos keräät tietoa vain itsellesi (kotitalouspoikkeus), mutta jos julkaiset kotitutkimuksesi missä vain tulevat tietosuojalait voimaan välittömästi.
