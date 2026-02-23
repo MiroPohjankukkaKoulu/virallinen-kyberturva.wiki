@@ -7,3 +7,10 @@ portteja käytetään monien eri sovellusten samanaikaiseen viestintään verkon
 
 d) tätä ei tarvinnut tehdä
 
+e) sha256 arvon voi tarkistaa certutil kommandilla, eli mene ensin cmd ja siirry siellä cd komenolla tarkistettavan tiedostan kanssa samaan hakemistoon. leikitään että tiedoston nimi jonka haluat tarkistaa on "kakkaa.lumella.XD" ja se on hakemistossa C:\home\tarkeat sisällä. toimit näin:
+1. cd C:\home\tarkeat
+2. certutil -hashfile "kakkaa.lumella.XD" SHA256
+3. tästä syntyy sotkuinen hash symbolijono.
+4. vertaa symbolijonoa tiedoston kehittäjän jakamaan symbolijonoon. jos ne täsmäävät 100% olette molemmat saaneet sha256 arvon samasta tiedostosta. (hyvä muistaa että tämä ei tee tiedostosta 100% turvallista)
+
+f)
